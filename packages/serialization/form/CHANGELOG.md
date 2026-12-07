@@ -11,6 +11,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+## [1.19.1](https://github.com/microsoft/kiota-python/compare/microsoft-kiota-serialization-form-v1.19.0...microsoft-kiota-serialization-form-v1.19.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* **form:** keep unset and keyless object writes working ([b0d3ecf](https://github.com/microsoft/kiota-python/commit/b0d3ecfb8fa079303ce16409944419765cc80267))
+* **form:** only convert canonical date-time, date and UUID strings ([e011afa](https://github.com/microsoft/kiota-python/commit/e011afa2e1c1459aa4852ff1a5bd5a63b28d21cf))
+* **form:** only convert unambiguous date/datetime/UUID strings in additional data ([71d9e18](https://github.com/microsoft/kiota-python/commit/71d9e18fc8a09c55768cee6a8219668a14c4f5b4))
+* **form:** only convert unambiguous date/datetime/UUID strings in additional data ([60a0e30](https://github.com/microsoft/kiota-python/commit/60a0e30198de184c608f9b5a23872f8d0a2bfe82))
+* **form:** preserve whitespace in parsed field values ([f34e776](https://github.com/microsoft/kiota-python/commit/f34e776e36a5ace7baa975e770fb78597d8c5bd8))
+* **form:** preserve whitespace in parsed field values ([03eddb2](https://github.com/microsoft/kiota-python/commit/03eddb26b69e6b2792c579ed33d16c2bc1ea48fa))
+* **form:** raise for nested objects instead of writing them into the parent body ([d939776](https://github.com/microsoft/kiota-python/commit/d939776e3e94fc8865af14bb7b4f777bc222e75c))
+* **form:** raise for nested objects instead of writing them into the parent body ([0b19f9b](https://github.com/microsoft/kiota-python/commit/0b19f9b9c1bd2b7ef46b12995ffa740d304bacab)), closes [#946](https://github.com/microsoft/kiota-python/issues/946)
+* **form:** restore writer depth when a nested object is rejected ([41ed42a](https://github.com/microsoft/kiota-python/commit/41ed42a65854a99a9bb8bcc0e801b7aaf4013118))
+
 ## [1.19.0](https://github.com/microsoft/kiota-python/compare/microsoft-kiota-serialization-form-v1.18.0...microsoft-kiota-serialization-form-v1.19.0) (2026-11-26)
 
 
